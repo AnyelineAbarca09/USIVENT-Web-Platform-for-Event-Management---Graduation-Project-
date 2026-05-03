@@ -1,0 +1,32 @@
+[11-Dec-2025 06:23:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function ImageCreate() in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php:74
+Stack trace:
+#0 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php(32): QRimage::image(Array, 4, 2)
+#1 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(494): QRimage::png(Array, NULL, 4, 2, false)
+#2 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(286): QRencode->encodePNG('PRUEBA QR USIVE...', NULL, false)
+#3 C:\xampp\htdocs\usivent_project\public\test_qr.php(17): QRcode::png('PRUEBA QR USIVE...', NULL, 1, 4, 2)
+#4 {main}
+  thrown in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php on line 74
+[11-Dec-2025 06:25:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function ImageCreate() in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php:74
+Stack trace:
+#0 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php(32): QRimage::image(Array, 4, 2)
+#1 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(494): QRimage::png(Array, NULL, 4, 2, false)
+#2 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(286): QRencode->encodePNG('PRUEBA QR USIVE...', NULL, false)
+#3 C:\xampp\htdocs\usivent_project\public\test_qr.php(17): QRcode::png('PRUEBA QR USIVE...', NULL, 1, 4, 2)
+#4 {main}
+  thrown in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php on line 74
+[11-Dec-2025 06:26:24 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function ImageCreate() in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php:74
+Stack trace:
+#0 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php(32): QRimage::image(Array, 4, 2)
+#1 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(494): QRimage::png(Array, NULL, 4, 2, false)
+#2 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(286): QRencode->encodePNG('PRUEBA QR USIVE...', NULL, false)
+#3 C:\xampp\htdocs\usivent_project\public\test_qr.php(17): QRcode::png('PRUEBA QR USIVE...', NULL, 1, 4, 2)
+#4 {main}
+  thrown in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php on line 74
+[11-Dec-2025 06:27:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function ImageCreate() in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php:74
+Stack trace:
+#0 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php(32): QRimage::image(Array, 4, 2)
+#1 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(494): QRimage::png(Array, NULL, 4, 2, false)
+#2 C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrencode.php(286): QRencode->encodePNG('PRUEBA QR USIVE...', NULL, false)
+#3 C:\xampp\htdocs\usivent_project\public\test_qr.php(17): QRcode::png('PRUEBA QR USIVE...', NULL, 1, 4, 2)
+#4 {main}
+  thrown in C:\xampp\htdocs\usivent_project\app\libs\phpqrcode\qrimage.php on line 74
